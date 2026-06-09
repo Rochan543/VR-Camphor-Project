@@ -1,0 +1,3 @@
+- [VR Camphor env quirks](vr-camphor-env.md) — bcryptjs only (no bcrypt), JWT uses SESSION_SECRET, Express 5 async patterns
+- [Orval hook naming](orval-hook-naming.md) — query key getters are get*QueryKey, not use*QueryKey; useGetCart options need queryKey included
+- [DB price type](db-price-type.md) — price columns are numeric (returns strings from PG), always parseFloat() before arithmetic
